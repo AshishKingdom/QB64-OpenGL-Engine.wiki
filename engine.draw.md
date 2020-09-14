@@ -6,7 +6,7 @@
 SUB engine.draw (m_ref AS _UNSIGNED LONG)
 ```
 
-- `m_ref` : Object/mesh handle return by any of engine.create(), engine.create.point(), engine.create.quad(), etc
+- `m_ref` : Object/Mesh handle return by any of engine.create(), engine.create.point(), engine.create.quad(), etc
 
 **Description**
 
